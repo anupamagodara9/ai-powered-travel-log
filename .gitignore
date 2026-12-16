@@ -221,3 +221,34 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+####################################
+
+# ========================================
+# AI-Powered Travel Log Project
+# ========================================
+
+# React / Node.js
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment variables and API keys
+.env.*
+!.env.example
+!.env.*.example
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Local AI models
+models/
+*.gguf
+*.safetensors
+
+# IDE settings
+.idea/
+.vscode/
