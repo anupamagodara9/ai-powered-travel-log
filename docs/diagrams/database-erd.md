@@ -1,4 +1,8 @@
+# TravelMate AI — Entity Relationship Diagram
 
+The following diagram represents the main entities and relationships in the TravelMate AI database.
+
+```mermaid
 erDiagram
     USERS ||--o{ TRIPS : owns
     TRIPS ||--o{ TRIP_DESTINATIONS : includes
@@ -78,3 +82,14 @@ erDiagram
         timestamp valid_from
         timestamp valid_to
     }
+```
+
+## Notes
+
+- A user can have multiple trips.
+- A trip can contain multiple destination stops.
+- A destination can belong to another destination, establishing geographical hierarchy.
+- A destination can contain multiple places.
+- Activities belong to a trip destination and a physical place.
+- Memories can belong to an entire trip or a specific destination stop.
+- Travel preferences preserve historical versions.
