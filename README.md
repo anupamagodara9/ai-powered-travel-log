@@ -10,7 +10,7 @@ Currently under development.
 
 - [x] Milestone 1: Project initialization and planning
 - [x] Milestone 2: Database design and documentation
-- [ ] Milestone 3: FastAPI backend foundation (in progress)
+- [x] Milestone 3: FastAPI backend foundation (completed)
 
 ## Technology Stack
 
